@@ -14,6 +14,16 @@ Fonctionnalités
 - Bootstrap (CDN)
 - Docker avec Laravel Sail
 
+## Équipe et répartition des tâches
+
+- AYOUBA GARBA Hassane
+- AHMAT TIDJANI Moustapha
+- CHAHI Hajar
+- EL OUALJI Assaad
+- BAHAFID Zakaria
+
+<img width="1651" height="474" alt="Diagramme de Gantt" src="https://github.com/user-attachments/assets/e697d6ed-ab18-416c-8ae4-16cad73a60ab" />
+
 ## Cadre du projet
 
 Projet réalisé dans le cadre du travail scolaire attribué par Prof. LAZAR Hajar.
